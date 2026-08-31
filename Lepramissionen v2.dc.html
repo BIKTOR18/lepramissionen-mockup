@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+@font-face{font-family:'Libre Baskerville';src:url('uploads/LibreBaskerville-VariableFont_wght.ttf') format('truetype');font-weight:400 700;font-display:swap}
+@font-face{font-family:'Libre Baskerville';src:url('uploads/LibreBaskerville-Italic-VariableFont_wght.ttf') format('truetype');font-weight:400 700;font-style:italic;font-display:swap}
+@font-face{font-family:'Josefin Sans';src:url('uploads/JosefinSans-Regular.ttf') format('truetype');font-weight:400;font-display:swap}
+@font-face{font-family:'Josefin Sans';src:url('uploads/JosefinSans-Medium.ttf') format('truetype');font-weight:500;font-display:swap}
+@font-face{font-family:'Josefin Sans';src:url('uploads/JosefinSans-SemiBold.ttf') format('truetype');font-weight:600;font-display:swap}
+@font-face{font-family:'Josefin Sans';src:url('uploads/JosefinSans-Bold.ttf') format('truetype');font-weight:700 800;font-display:swap}
+@font-face{font-family:'Roboto';src:url('uploads/Roboto-VariableFont_wdth,wght.ttf') format('truetype');font-weight:100 900;font-display:swap}
+@font-face{font-family:'Roboto';src:url('uploads/Roboto-Italic-VariableFont_wdth,wght.ttf') format('truetype');font-weight:100 900;font-style:italic;font-display:swap}
+@font-face{font-family:'Oswald';src:url('uploads/Oswald-VariableFont_wght-731d3a8c.ttf') format('truetype');font-weight:200 700;font-display:swap}
+html{scroll-behavior:smooth}
+@keyframes blobFloat{from{transform:translate(-14px,-26px) rotate(-5deg)}to{transform:translate(16px,24px) rotate(6deg)}}
+@keyframes blobDrift{from{transform:translate(20px,14px) rotate(5deg) scale(1.06)}to{transform:translate(-18px,-24px) rotate(-6deg) scale(.94)}}
+body{margin:0;background:#FAF6F1;color:#2B050B;font-family:'Roboto',sans-serif;-webkit-font-smoothing:antialiased}
+a{color:#9C1B2A;text-decoration:none;transition:color .2s ease,background-color .25s ease,transform .25s ease,border-color .2s ease}
+a:hover{color:#6E101C}
+</style>
+</helmet>
+
+<div data-screen-label="Topbar" style="background:#9C1B2A;color:#F3DCD3;font-family:'Josefin Sans',sans-serif;font-size:13px;font-weight:500;letter-spacing:.02em">
+  <div style="max-width:1200px;margin:0 auto;padding:10px 32px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap">
+    <span>Godkänd för 90-konto · Din gåva är trygg</span>
+    <span>Swish <strong style="color:#fff;font-weight:700">900 39 30</strong> · Tel 019-58 37 90</span>
+  </div>
+</div>
+
+<nav id="mainnav" data-screen-label="Nav" style="position:sticky;top:0;z-index:100;background:#FAF6F1;box-shadow:0 1px 0 #F0E1D8">
+  <div style="max-width:1200px;margin:0 auto;padding:12px 32px;display:flex;align-items:center;justify-content:space-between;gap:24px">
+    <a href="#topp" style="display:flex;align-items:center"><img src="https://lepramissionen.se/wp-content/uploads/2023/04/lepramissionen.png" alt="Lepramissionen" style="height:58px;display:block"></a>
+    <div style="display:flex;align-items:center;gap:40px;font-family:'Josefin Sans',sans-serif;font-size:16px;font-weight:500">
+      <a href="#om-lepra" style="color:#2B050B" style-hover="color:#9C1B2A">Vad är lepra?</a>
+      <a href="#arbetet" style="color:#2B050B" style-hover="color:#9C1B2A">Vårt arbete</a>
+      <a href="#berattelser" style="color:#2B050B" style-hover="color:#9C1B2A">Berättelser</a>
+      <a href="#kontakt" style="color:#2B050B" style-hover="color:#9C1B2A">Kontakt</a>
+    </div>
+    <div style="display:flex;align-items:center;gap:24px;font-family:'Josefin Sans',sans-serif;font-weight:500;font-size:16px">
+      <a href="#ge" style="background:#2B050B;color:#fff;padding:14px 26px;border-radius:9999px" style-hover="background:#9C1B2A;color:#fff">Stöd arbetet</a>
+    </div>
+  </div>
+</nav>
+
+<header id="topp" data-screen-label="Hero" style="background:#FAF6F1;position:relative;overflow:hidden">
+  <div style="position:absolute;top:48px;left:4%;width:130px;height:114px;background:radial-gradient(circle at 30% 28%,#F2CDBF,#E8B7A9);opacity:.75;animation:blobFloat 20s ease-in-out infinite alternate;border-radius:62% 38% 55% 45% / 55% 48% 52% 45%"></div>
+  <div style="position:absolute;top:52%;right:-60px;width:170px;height:146px;background:radial-gradient(circle at 30% 28%,#FBEBD9,#F6DDC4);opacity:.85;animation:blobDrift 24s ease-in-out -3s infinite alternate;border-radius:45% 55% 60% 40% / 50% 60% 40% 50%"></div>
+  <div style="position:absolute;bottom:110px;left:-42px;width:95px;height:88px;background:radial-gradient(circle at 30% 28%,#B53A47,#9C1B2A);opacity:.55;animation:blobFloat 17s ease-in-out -5s infinite alternate;border-radius:55% 45% 48% 52% / 45% 55% 45% 55%"></div>
+  <div style="position:absolute;top:96px;right:19%;width:56px;height:52px;background:radial-gradient(circle at 30% 28%,#F9EAE3,#F3DCD3);opacity:.9;animation:blobDrift 16s ease-in-out -2s infinite alternate;border-radius:50% 50% 42% 58% / 58% 42% 58% 42%"></div>
+  <div style="position:absolute;top:36px;left:32%;width:44px;height:40px;background:radial-gradient(circle at 30% 28%,#F2CDBF,#E8B7A9);opacity:.7;animation:blobFloat 14s ease-in-out -3s infinite alternate;border-radius:56% 44% 50% 50% / 48% 56% 44% 52%"></div>
+  <div style="position:absolute;top:150px;left:16%;width:66px;height:60px;background:radial-gradient(circle at 30% 28%,#FBEBD9,#F6DDC4);opacity:.85;animation:blobDrift 19s ease-in-out -6s infinite alternate;border-radius:48% 52% 58% 42% / 54% 46% 56% 44%"></div>
+  <div style="position:absolute;top:230px;right:9%;width:50px;height:46px;background:radial-gradient(circle at 30% 28%,#B53A47,#9C1B2A);opacity:.45;animation:blobFloat 22s ease-in-out -4s infinite alternate;border-radius:52% 48% 44% 56% / 58% 44% 56% 42%"></div>
+  <div style="max-width:1200px;margin:0 auto;padding:96px 32px 40px;position:relative;text-align:center;display:flex;flex-direction:column;align-items:center">
+    <p style="margin:0 0 24px;font-family:'Josefin Sans',sans-serif;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:#2B050B;font-weight:500">Hälsa · Hopp · Rättvisa</p>
+    <h1 style="margin:0 0 24px;font-family:'Libre Baskerville',serif;font-weight:500;font-style:italic;font-size:88px;line-height:1.06;word-spacing:normal;letter-spacing:-.01em;color:#2B050B;text-wrap:balance;max-width:14ch">För en värld <span style="color:#9C1B2A">utan <span style="text-decoration:underline;text-underline-offset:8px;text-decoration-thickness:4px">lepra</span></span>.</h1>
+    <p style="margin:0 0 36px;font-size:18px;line-height:1.5;color:#4A0D17;max-width:600px;text-wrap:pretty">Utan behandling riskerar den som drabbas av lepra livslånga skador och utanförskap. Tillsammans ger vi behandling, upprättelse och nya möjligheter till dem som drabbats.</p>
+    <div style="display:flex;gap:16px;flex-wrap:wrap;justify-content:center;align-items:center;font-family:'Josefin Sans',sans-serif;font-weight:500;font-size:16px">
+      <a href="#ge" style="background:#2B050B;color:#fff;padding:16px 32px;border-radius:9999px" style-hover="background:#9C1B2A;color:#fff">Swisha en gåva</a>
+      <a href="https://lepramissionen.se/bli-manadsgivare/" style="border:2px solid #9C1B2A;color:#4A0D17;padding:14px 30px;border-radius:9999px" style-hover="background:#9C1B2A;color:#fff">Bli månadsgivare</a>
+    </div>
+    <p style="margin:20px 0 0;font-size:13px;color:#4A0D17;opacity:.75">Godkänd för 90-konto · Kontrolleras av Svensk Insamlingskontroll</p>
+    <div style="display:flex;gap:20px;align-items:flex-end;justify-content:center;margin-top:64px;position:relative">
+      <img data-reveal="" src="uploads/Rural Children Photo.jpg" alt="Barn i ett projektområde" style="width:clamp(210px,28vw,340px);aspect-ratio:2/3;object-fit:cover;border-radius:20px">
+      <img data-reveal="" src="uploads/African Children Photo.jpg" alt="Barn i ett av Lepramissionens projekt" style="width:clamp(210px,28vw,340px);aspect-ratio:2/3;object-fit:cover;border-radius:20px">
+      <img data-reveal="" src="uploads/African Children Photo (2).jpg" alt="Leende barn i ett projekt" style="width:clamp(210px,28vw,340px);aspect-ratio:2/3;object-fit:cover;border-radius:20px">
+    </div>
+  </div>
+  <div style="max-width:1200px;margin:0 auto;padding:40px 32px 110px;display:grid;grid-template-columns:repeat(3,1fr);gap:24px;position:relative">
+    <article data-reveal="" style="background:#E8B7A9;border-radius:0;padding:40px 36px">
+      <p style="margin:0 0 12px;font-family:'Josefin Sans',sans-serif;font-size:11px;letter-spacing:.1em;text-transform:uppercase;font-weight:500;color:#2B050B">Hälsa</p>
+      <h3 style="margin:0 0 12px;font-family:'Josefin Sans',sans-serif;font-weight:700;font-size:24px;letter-spacing:-.02em;color:#2B050B">Behandling &amp; vård</h3>
+      <p style="margin:0;font-size:16px;line-height:1.5;color:#4A0D17">Tidig diagnos, antibiotika, sårvård och rehabilitering minskar risken för bestående skador.</p>
+    </article>
+    <article data-reveal="" style="background:#9C1B2A;border-radius:0;padding:40px 36px">
+      <p style="margin:0 0 12px;font-family:'Josefin Sans',sans-serif;font-size:11px;letter-spacing:.1em;text-transform:uppercase;font-weight:500;color:#F6DDC4">Hopp</p>
+      <h3 style="margin:0 0 12px;font-family:'Josefin Sans',sans-serif;font-weight:700;font-size:24px;letter-spacing:-.02em;color:#fff">Rättvisa &amp; inflytande</h3>
+      <p style="margin:0;font-size:16px;line-height:1.5;color:#F3DCD3">Vi bryter stigmat och ger lepradrabbade inflytande över sina egna liv – i Indien, Nigeria och DR Kongo.</p>
+    </article>
+    <article data-reveal="" style="background:#F6DDC4;border-radius:0;padding:40px 36px">
+      <p style="margin:0 0 12px;font-family:'Josefin Sans',sans-serif;font-size:11px;letter-spacing:.1em;text-transform:uppercase;font-weight:500;color:#2B050B">Utbildning</p>
+      <h3 style="margin:0 0 12px;font-family:'Josefin Sans',sans-serif;font-weight:700;font-size:24px;letter-spacing:-.02em;color:#2B050B">Globala målen</h3>
+      <p style="margin:0;font-size:16px;line-height:1.5;color:#4A0D17">Gratis pedagogiskt material för skolor och kyrkor som vill arbeta med de globala målen.</p>
+    </article>
+  </div>
+</header>
+
+<section data-screen-label="Statistik" style="background:#9C1B2A;position:relative;overflow:hidden">
+  <div style="position:absolute;top:-32px;left:-32px;width:110px;height:98px;background:radial-gradient(circle at 30% 28%,#C4525E,#B53A47);opacity:.6;animation:blobFloat 18s ease-in-out infinite alternate;border-radius:58% 42% 50% 50% / 48% 55% 45% 52%"></div>
+  <div style="position:absolute;top:-26px;left:58%;width:70px;height:62px;background:radial-gradient(circle at 30% 28%,#8E1826,#7E1422);opacity:.8;animation:blobFloat 15s ease-in-out -1s infinite alternate;border-radius:62% 38% 55% 45% / 55% 48% 52% 45%"></div>
+  <div style="max-width:1200px;margin:0 auto;padding:80px 32px;position:relative;display:grid;grid-template-columns:repeat(4,1fr);gap:32px;text-align:center">
+    <div data-reveal="">
+      <div style="font-family:'Josefin Sans',sans-serif;font-weight:700;font-size:52px;letter-spacing:-.03em;line-height:1;color:#fff"><span data-count="200000" data-sep="1">0</span>+</div>
+      <p style="margin:12px 0 0;font-size:15px;color:#F3DCD3;line-height:1.5">personer får en lepradiagnos varje år</p>
+    </div>
+    <div data-reveal="">
+      <div style="font-family:'Josefin Sans',sans-serif;font-weight:700;font-size:52px;letter-spacing:-.03em;line-height:1;color:#F6DDC4">2 min</div>
+      <p style="margin:12px 0 0;font-size:15px;color:#F3DCD3;line-height:1.5">varannan minut får någon diagnosen</p>
+    </div>
+    <div data-reveal="">
+      <div style="font-family:'Josefin Sans',sans-serif;font-weight:700;font-size:52px;letter-spacing:-.03em;line-height:1;color:#fff">1 av <span data-count="10">0</span></div>
+      <p style="margin:12px 0 0;font-size:15px;color:#F3DCD3;line-height:1.5">som drabbas är barn</p>
+    </div>
+    <div data-reveal="">
+      <div style="font-family:'Josefin Sans',sans-serif;font-weight:700;font-size:52px;letter-spacing:-.03em;line-height:1;color:#F6DDC4"><span data-count="6">0</span> mån</div>
+      <p style="margin:12px 0 0;font-size:15px;color:#F3DCD3;line-height:1.5">behandling kan räcka vid tidig diagnos</p>
+    </div>
+  </div>
+</section>
+
+<section id="om-lepra" data-screen-label="Om lepra" style="background:#FAF6F1;position:relative;overflow:hidden">
+  <div style="position:absolute;top:-38px;right:-38px;width:125px;height:108px;background:radial-gradient(circle at 30% 28%,#F2CDBF,#E8B7A9);opacity:.7;animation:blobFloat 20s ease-in-out -4s infinite alternate;border-radius:45% 55% 60% 40% / 50% 60% 40% 50%"></div>
+  <div style="position:absolute;bottom:-30px;left:-30px;width:85px;height:78px;background:radial-gradient(circle at 30% 28%,#B53A47,#9C1B2A);opacity:.5;animation:blobDrift 17s ease-in-out infinite alternate;border-radius:55% 45% 48% 52% / 45% 55% 45% 55%"></div>
+  <div style="position:absolute;top:58%;right:-46px;width:72px;height:66px;background:radial-gradient(circle at 30% 28%,#FBEBD9,#F6DDC4);opacity:.85;animation:blobFloat 22s ease-in-out -7s infinite alternate;border-radius:50% 50% 42% 58% / 58% 42% 58% 42%"></div>
+  <div style="max-width:1200px;margin:0 auto;padding:80px 32px;position:relative;display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center">
+    <div data-reveal="" style="background:#F6DDC4;border-radius:56px;padding:56px 48px;position:relative;overflow:hidden;min-height:380px;display:flex;flex-direction:column;justify-content:center">
+      <div style="position:absolute;top:-30px;right:-30px;width:140px;height:130px;background:#E8B7A9;opacity:.8;border-radius:55% 45% 48% 52% / 45% 55% 45% 55%"></div>
+      <div style="position:absolute;bottom:-24px;left:36px;width:90px;height:84px;background:#9C1B2A;opacity:.65;border-radius:62% 38% 55% 45% / 55% 48% 52% 45%"></div>
+      <div style="position:relative">
+        <img src="uploads/Rural Children Photo (1).jpg" alt="Barn i ett område där lepra förekommer" style="width:100%;height:220px;object-fit:cover;border-radius:32px;display:block;margin-bottom:24px">
+        <div style="font-family:'Josefin Sans',sans-serif;font-weight:700;font-size:72px;letter-spacing:-.03em;line-height:1;color:#9C1B2A">95 %</div>
+        <p style="margin:14px 0 0;font-size:17px;line-height:1.5;color:#4A0D17;max-width:34ch">av alla människor har ett immunförsvar som skyddar mot lepra. Något vaccin finns ännu inte – men forskning pågår.</p>
+      </div>
+    </div>
+    <div data-reveal="">
+      <p style="margin:0 0 16px;font-family:'Josefin Sans',sans-serif;font-size:11px;letter-spacing:.1em;text-transform:uppercase;font-weight:500;color:#2B050B">Sjukdomen</p>
+      <h2 style="margin:0 0 20px;font-family:'Josefin Sans',sans-serif;font-weight:700;font-size:38px;letter-spacing:-.02em;line-height:1.1;color:#2B050B;text-wrap:balance">Vad är lepra – och varför drabbar den fortfarande?</h2>
+      <p style="margin:0 0 14px;font-size:17px;line-height:1.55;color:#4A0D17;text-wrap:pretty">Lepra orsakas av en bakterie som angriper huden och de ytliga nerverna. Ofta är en ljus fläck utan känsel det första tecknet. Utan behandling kan sjukdomen leda till svårläkta sår, förlamningar och ett livslångt utanförskap.</p>
+      <p style="margin:0 0 26px;font-size:17px;line-height:1.55;color:#4A0D17;text-wrap:pretty">Lepra går att bota. Vid tidig diagnos räcker ofta sex månaders antibiotikabehandling, och redan efter två veckor är man inte längre smittsam.</p>
+      <a href="https://lepramissionen.se/sjukdomen/" style="font-family:'Josefin Sans',sans-serif;font-weight:500;font-size:16px;color:#2B050B" style-hover="color:#9C1B2A">Läs mer om sjukdomen</a>
+    </div>
+  </div>
+</section>
+
+<section data-screen-label="90-konto" style="background:#F3E4DA;position:relative">
+  <div data-reveal="" style="position:relative">
+    <div style="max-width:1200px;margin:0 auto;padding:28px 32px;display:flex;align-items:center;gap:24px;flex-wrap:wrap">
+      <img src="https://lepramissionen.se/wp-content/uploads/2023/04/90konto.png" alt="90-konto" style="height:56px">
+      <div style="flex:1;min-width:280px">
+        <h3 style="margin:0 0 6px;font-family:'Josefin Sans',sans-serif;font-weight:700;font-size:20px;letter-spacing:-.02em;color:#2B050B">Vi är godkända för 90-konto</h3>
+        <p style="margin:0;font-size:14.5px;line-height:1.5;color:#4A0D17">90-kontot kontrolleras av Svensk Insamlingskontroll, som granskar att insamlade medel används rätt.</p>
+      </div>
+      <a href="https://lepramissionen.se/styr-och-policydokument/" style="font-family:'Josefin Sans',sans-serif;font-weight:500;font-size:15px;color:#9C1B2A" style-hover="color:#2B050B">Styr- &amp; policydokument</a>
+    </div>
+  </div>
+</section>
+
+<section id="arbetet" data-screen-label="Vårt arbete" style="background:#fff;position:relative;overflow:hidden">
+  <div style="position:absolute;top:45%;left:calc(50% - 34px);width:68px;height:62px;background:radial-gradient(circle at 30% 28%,#F9EAE3,#F3DCD3);opacity:.9;animation:blobFloat 15s ease-in-out -1s infinite alternate;border-radius:58% 42% 50% 50% / 48% 55% 45% 52%"></div>
+  <div style="position:absolute;bottom:-64px;right:-56px;width:140px;height:118px;background:radial-gradient(circle at 30% 28%,#FBEBD9,#F6DDC4);opacity:.75;animation:blobDrift 24s ease-in-out -7s infinite alternate;border-radius:52% 48% 44% 56% / 58% 42% 58% 42%"></div>
+  <div style="position:absolute;top:-30px;right:32%;width:75px;height:68px;background:radial-gradient(circle at 30% 28%,#F2CDBF,#E8B7A9);opacity:.55;animation:blobFloat 18s ease-in-out -3s infinite alternate;border-radius:62% 38% 55% 45% / 55% 48% 52% 45%"></div>
+  <div style="max-width:1200px;margin:0 auto;padding:80px 32px;position:relative;display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center">
+    <div data-reveal="">
+      <p style="margin:0 0 16px;font-family:'Josefin Sans',sans-serif;font-size:11px;letter-spacing:.1em;text-transform:uppercase;font-weight:500;color:#2B050B">Vårt arbete</p>
+      <h2 style="margin:0 0 20px;font-family:'Josefin Sans',sans-serif;font-weight:700;font-size:38px;letter-spacing:-.02em;line-height:1.1;color:#2B050B;text-wrap:balance">Vi kommer med hälsa, hopp och rättvisa</h2>
+      <p style="margin:0 0 26px;font-size:17px;line-height:1.55;color:#4A0D17;text-wrap:pretty">Tillsammans med lokala partner arbetar vi med behandling, rehabilitering och stöd till självförsörjning. I tidningen Uppdrag Lepra kan du läsa reportage från projekten.</p>
+      <a href="https://lepramissionen.se/arbetet/" style="display:inline-block;font-family:'Josefin Sans',sans-serif;font-weight:500;font-size:16px;background:#2B050B;color:#fff;padding:15px 30px;border-radius:9999px" style-hover="background:#9C1B2A;color:#fff">Upptäck projekten</a>
+    </div>
+    <div data-reveal="" style="background:#E8B7A9;border-radius:56px;padding:56px 48px;position:relative;overflow:hidden;min-height:380px;display:flex;flex-direction:column;justify-content:center;gap:16px">
+      <div style="position:absolute;top:-26px;left:-26px;width:120px;height:110px;background:#F6DDC4;opacity:.9;border-radius:45% 55% 60% 40% / 50% 60% 40% 50%"></div>
+      <div style="position:absolute;bottom:-30px;right:-20px;width:150px;height:140px;background:#9C1B2A;opacity:.55;border-radius:55% 45% 48% 52% / 45% 55% 45% 55%"></div>
+      <img src="uploads/Lagos Food Bank Photo (1).jpg" alt="Barn i ett av projekten" style="width:100%;height:230px;object-fit:cover;object-position:center 30%;border-radius:32px;display:block;position:relative">
+      <p style="margin:8px 0 0;font-family:'Josefin Sans',sans-serif;font-size:11px;letter-spacing:.1em;text-transform:uppercase;font-weight:500;color:#4A0D17;position:relative">Vi finns i</p>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;position:relative;font-family:'Josefin Sans',sans-serif;font-weight:700;letter-spacing:-.02em;color:#2B050B">
+        <span style="font-size:32px;line-height:1.09">Indien</span>
+        <span style="font-size:32px;line-height:1.09">·</span>
+        <span style="font-size:32px;line-height:1.09">Nigeria</span>
+        <span style="font-size:32px;line-height:1.09">·</span>
+        <span style="font-size:32px;line-height:1.09">DR Kongo</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="ge" data-screen-label="Donera" style="background:#FAF6F1;position:relative;overflow:hidden">
+  <div style="max-width:1200px;margin:0 auto;padding:80px 32px;position:relative">
+    <div style="text-align:center;max-width:600px;margin:0 auto 56px" data-reveal="">
+      <p style="margin:0 0 16px;font-family:'Josefin Sans',sans-serif;font-size:11px;letter-spacing:.1em;text-transform:uppercase;font-weight:500;color:#2B050B">Stöd arbetet</p>
+      <h2 style="margin:0 0 16px;font-family:'Josefin Sans',sans-serif;font-weight:700;font-size:52px;letter-spacing:-.03em;line-height:1;color:#2B050B">Din gåva gör skillnad</h2>
+      <p style="margin:0;font-size:18px;line-height:1.5;color:#4A0D17">Gåvor via vårt 90-konto går till arbetet för leprasjuka och kontrolleras av Svensk Insamlingskontroll.</p>
+    </div>
+    <div style="display:grid;grid-template-columns:1.1fr .9fr;gap:24px;align-items:stretch">
+      <div data-reveal="" style="background:#9C1B2A;border-radius:56px;padding:48px 44px;color:#fff;display:flex;flex-direction:column;gap:24px;position:relative;overflow:hidden">
+        <div style="position:absolute;top:-40px;right:-40px;width:170px;height:160px;background:#B7273A;border-radius:55% 45% 48% 52% / 45% 55% 45% 55%"></div>
+        <div style="display:flex;align-items:center;justify-content:space-between;gap:16px;position:relative">
+          <h3 style="margin:0;font-family:'Josefin Sans',sans-serif;font-weight:700;font-size:30px;letter-spacing:-.02em">Swisha en gåva</h3>
+          <span style="background:#2B050B;color:#fff;font-family:'Josefin Sans',sans-serif;font-size:13px;font-weight:500;padding:10px 18px;border-radius:9999px">900 39 30</span>
+        </div>
+        <ol style="margin:0;padding-left:20px;font-size:16px;line-height:1.9;color:#F3DCD3;position:relative">
+          <li>Öppna Swish-appen</li>
+          <li>Skriv in <strong style="color:#fff">900 39 30</strong> eller tryck på en knapp nedan</li>
+          <li>Ange valfritt belopp och swisha</li>
+        </ol>
+        <div style="display:flex;gap:12px;flex-wrap:wrap;position:relative;font-family:'Josefin Sans',sans-serif">
+          <a href="{{ swish100 }}" style="flex:1;min-width:110px;text-align:center;background:#fff;color:#9C1B2A;padding:16px 10px;border-radius:9999px;font-weight:700;font-size:17px" style-hover="background:#F6DDC4;color:#2B050B">100 kr</a>
+          <a href="{{ swish200 }}" style="flex:1;min-width:110px;text-align:center;background:#fff;color:#9C1B2A;padding:16px 10px;border-radius:9999px;font-weight:700;font-size:17px" style-hover="background:#F6DDC4;color:#2B050B">200 kr</a>
+          <a href="{{ swish500 }}" style="flex:1;min-width:110px;text-align:center;background:#fff;color:#9C1B2A;padding:16px 10px;border-radius:9999px;font-weight:700;font-size:17px" style-hover="background:#F6DDC4;color:#2B050B">500 kr</a>
+        </div>
+        <p style="margin:0;font-size:12.5px;color:#E4B9AE;line-height:1.5;position:relative">Knapparna öppnar Swish-appen med mottagare och summa ifyllt. Fungerar endast med Swish-appen installerad.</p>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:24px">
+        <div data-reveal="" style="background:#fff;border:1px solid #F0E1D8;border-radius:24px;padding:36px;flex:1">
+          <h3 style="margin:0 0 10px;font-family:'Josefin Sans',sans-serif;font-weight:700;font-size:24px;letter-spacing:-.02em;color:#2B050B">Bli månadsgivare</h3>
+          <p style="margin:0 0 20px;font-size:16px;line-height:1.5;color:#4A0D17">Ett regelbundet stöd gör att vi kan planera och arbeta långsiktigt.</p>
+          <a href="https://lepramissionen.se/bli-manadsgivare/" style="display:inline-block;font-family:'Josefin Sans',sans-serif;font-weight:500;font-size:15px;background:#2B050B;color:#fff;padding:13px 26px;border-radius:9999px" style-hover="background:#9C1B2A;color:#fff">Bli månadsgivare</a>
+        </div>
+        <div data-reveal="" style="background:#fff;border:1px solid #F0E1D8;border-radius:24px;padding:36px;flex:1">
+          <h3 style="margin:0 0 14px;font-family:'Josefin Sans',sans-serif;font-weight:700;font-size:24px;letter-spacing:-.02em;color:#2B050B">Fler sätt att ge</h3>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;font-family:'Josefin Sans',sans-serif;font-size:15px;font-weight:500">
+            <a href="https://lepramissionen.se/starta-insamling" style="color:#9C1B2A" style-hover="color:#2B050B">Starta insamling</a>
+            <a href="https://lepramissionen.se/ge-en-hogtidsgava/" style="color:#9C1B2A" style-hover="color:#2B050B">Högtidsgåva</a>
+            <a href="https://lepramissionen.se/ge-en-minnesgava/" style="color:#9C1B2A" style-hover="color:#2B050B">Minnesgåva</a>
+            <a href="https://lepramissionen.se/ge-en-testamentsgava/" style="color:#9C1B2A" style-hover="color:#2B050B">Testamentsgåva</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="berattelser" data-screen-label="Berättelser" style="background:#fff;position:relative;overflow:hidden">
+  <div style="position:absolute;top:44px;left:-52px;width:122px;height:106px;background:radial-gradient(circle at 30% 28%,#FBEBD9,#F6DDC4);opacity:.8;animation:blobDrift 21s ease-in-out -2s infinite alternate;border-radius:58% 42% 50% 50% / 48% 55% 45% 52%"></div>
+  <div style="position:absolute;bottom:34px;right:-34px;width:90px;height:82px;background:radial-gradient(circle at 30% 28%,#F2CDBF,#E8B7A9);opacity:.6;animation:blobFloat 17s ease-in-out -6s infinite alternate;border-radius:52% 48% 44% 56% / 58% 42% 58% 42%"></div>
+  <div style="position:absolute;top:-30px;right:22%;width:66px;height:60px;background:radial-gradient(circle at 30% 28%,#F9EAE3,#F3DCD3);opacity:.9;animation:blobDrift 19s ease-in-out -4s infinite alternate;border-radius:62% 38% 55% 45% / 55% 48% 52% 45%"></div>
+  <div style="max-width:1200px;margin:0 auto;padding:80px 32px;position:relative">
+    <div style="text-align:center;max-width:600px;margin:0 auto 56px" data-reveal="">
+      <p style="margin:0 0 16px;font-family:'Josefin Sans',sans-serif;font-size:11px;letter-spacing:.1em;text-transform:uppercase;font-weight:500;color:#2B050B">Berättelser</p>
+      <h2 style="margin:0 0 16px;font-family:'Josefin Sans',sans-serif;font-weight:700;font-size:40px;letter-spacing:-.02em;line-height:1.09;color:#2B050B;text-wrap:balance">Röster från projekten</h2>
+      <p style="margin:0;font-size:18px;line-height:1.5;color:#4A0D17">Röster ur tidningen Uppdrag Lepra, från projekten i Indien, Nigeria och DR Kongo.</p>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:24px">
+      <article data-reveal="" style="background:#FAF6F1;border-radius:24px;overflow:hidden;display:flex;flex-direction:column">
+        <img src="uploads/Rural Asian People Photo.jpg" alt="Från ett projekt i Indien" style="width:100%;aspect-ratio:1/1;object-fit:cover;display:block">
+        <div style="padding:24px;display:flex;flex-direction:column;gap:12px;flex:1">
+          <p style="margin:0;font-family:'Josefin Sans',sans-serif;font-size:11px;letter-spacing:.1em;text-transform:uppercase;font-weight:500;color:#9C1B2A">Indien</p>
+          <p style="margin:0;font-size:16px;line-height:1.5;color:#2B050B">”Jag fick behandling i tid och har inga bestående skador. Idag arbetar jag igen och kan försörja min familj.”</p>
+          <footer style="font-size:13px;color:#7A5A50;margin-top:auto">Deltagare i lepraprojekt</footer>
+        </div>
+      </article>
+      <article data-reveal="" style="background:#FAF6F1;border-radius:24px;overflow:hidden;display:flex;flex-direction:column">
+        <img src="uploads/Africa Children Photo.jpg" alt="Barn i ett projekt i Nigeria" style="width:100%;aspect-ratio:1/1;object-fit:cover;display:block">
+        <div style="padding:24px;display:flex;flex-direction:column;gap:12px;flex:1">
+          <p style="margin:0;font-family:'Josefin Sans',sans-serif;font-size:11px;letter-spacing:.1em;text-transform:uppercase;font-weight:500;color:#9C1B2A">Nigeria</p>
+          <p style="margin:0;font-size:16px;line-height:1.5;color:#2B050B">”När min pappa blev sjuk fick jag sluta skolan. Efter behandlingen har han kunnat börja arbeta igen, och jag går i skolan.”</p>
+          <footer style="font-size:13px;color:#7A5A50;margin-top:auto">Familj i lepraprojekt</footer>
+        </div>
+      </article>
+      <article data-reveal="" style="background:#FAF6F1;border-radius:24px;overflow:hidden;display:flex;flex-direction:column">
+        <img src="uploads/Africa Children Photo (1).jpg" alt="Syskon i ett projekt i DR Kongo" style="width:100%;aspect-ratio:1/1;object-fit:cover;display:block">
+        <div style="padding:24px;display:flex;flex-direction:column;gap:12px;flex:1">
+          <p style="margin:0;font-family:'Josefin Sans',sans-serif;font-size:11px;letter-spacing:.1em;text-transform:uppercase;font-weight:500;color:#9C1B2A">DR Kongo</p>
+          <p style="margin:0;font-size:16px;line-height:1.5;color:#2B050B">”Tack vare sårvården slapp jag amputera foten. Nu deltar jag i en spargrupp och har startat en liten handel.”</p>
+          <footer style="font-size:13px;color:#7A5A50;margin-top:auto">Deltagare i lepraprojekt</footer>
+        </div>
+      </article>
+    </div>
+    <div style="text-align:center;margin-top:56px" data-reveal="">
+      <a href="#ge" style="display:inline-block;font-family:'Josefin Sans',sans-serif;font-weight:500;font-size:16px;background:#2B050B;color:#fff;padding:16px 34px;border-radius:9999px" style-hover="background:#9C1B2A;color:#fff">Ge en gåva idag</a>
+    </div>
+  </div>
+</section>
+
+<footer id="kontakt" data-screen-label="Footer" style="background:#FAF6F1;border-top:1px solid #F0E1D8;font-size:15px;color:#4A0D17;position:relative;overflow:hidden">
+  <div style="max-width:1200px;margin:0 auto;padding:64px 32px 40px;position:relative;display:grid;grid-template-columns:1.2fr 1fr 1fr 1fr;gap:40px">
+    <div>
+      <img src="https://lepramissionen.se/wp-content/uploads/2023/04/lepramissionen.png" alt="Lepramissionen" style="height:40px;display:block;margin-bottom:16px">
+      <p style="margin:0;line-height:1.6;max-width:32ch">Lepramissionen arbetar för en värld utan lepra, med hälsa, hopp och rättvisa för de drabbade.</p>
+      <img src="https://lepramissionen.se/wp-content/uploads/2023/04/90konto.png" alt="90-konto" style="height:48px;margin-top:20px">
+    </div>
+    <div>
+      <h4 style="margin:0 0 16px;font-family:'Josefin Sans',sans-serif;font-size:11px;letter-spacing:.1em;text-transform:uppercase;font-weight:500;color:#2B050B">Kontakt</h4>
+      <p style="margin:0;line-height:1.9">Mastgatan 2D<br>692 71 Kumla<br><a href="mailto:info@lepramissionen.se">info@lepramissionen.se</a><br><a href="tel:+4619583790">019-58 37 90</a></p>
+    </div>
+    <div>
+      <h4 style="margin:0 0 16px;font-family:'Josefin Sans',sans-serif;font-size:11px;letter-spacing:.1em;text-transform:uppercase;font-weight:500;color:#2B050B">Genvägar</h4>
+      <div style="display:flex;flex-direction:column;gap:10px">
+        <a href="https://lepramissionen.se/om-oss/" style="color:#4A0D17" style-hover="color:#9C1B2A">Om oss</a>
+        <a href="https://lepramissionen.se/for-foretag/" style="color:#4A0D17" style-hover="color:#9C1B2A">För företag</a>
+        <a href="https://lepramissionen.se/lediga-tjanster/" style="color:#4A0D17" style-hover="color:#9C1B2A">Lediga tjänster</a>
+        <a href="https://lepramissionen.se/styr-och-policydokument/" style="color:#4A0D17" style-hover="color:#9C1B2A">Styr- &amp; policydokument</a>
+      </div>
+    </div>
+    <div>
+      <h4 style="margin:0 0 16px;font-family:'Josefin Sans',sans-serif;font-size:11px;letter-spacing:.1em;text-transform:uppercase;font-weight:500;color:#2B050B">Ge en gåva</h4>
+      <div style="display:flex;flex-direction:column;gap:10px">
+        <span>Swish: <strong style="color:#2B050B">900 39 30</strong></span>
+        <a href="https://lepramissionen.se/bli-manadsgivare/" style="color:#4A0D17" style-hover="color:#9C1B2A">Bli månadsgivare</a>
+        <a href="https://lepramissionen.se/starta-insamling" style="color:#4A0D17" style-hover="color:#9C1B2A">Starta insamling</a>
+        <a href="https://lepramissionen.se/stod-arbetet/" style="color:#9C1B2A;font-weight:600" style-hover="color:#2B050B">Stöd arbetet</a>
+      </div>
+    </div>
+  </div>
+  <div style="background:#9C1B2A">
+    <div style="max-width:1200px;margin:0 auto;padding:20px 32px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:12.5px;color:#F3DCD3">
+      <span>© 2026 Lepramissionen · Godkänd för 90-konto, kontrolleras av Svensk Insamlingskontroll</span>
+      <span>Designkoncept – ej officiell webbplats</span>
+    </div>
+  </div>
+</footer>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;animationer&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Beteende&quot;},&quot;swishMeddelande&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;Lepramissionen - Värdighet&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Swish&quot;}}">
+class Component extends DCLogic {
+  swishLink(amount) {
+    const msg = this.props.swishMeddelande ?? 'Lepramissionen - Värdighet';
+    const data = JSON.stringify({version:1,payee:{value:'9003930',editable:false},amount:{value:amount,editable:false},message:{value:msg,editable:false}});
+    return 'swish://payment?data=' + encodeURIComponent(data);
+  }
+  componentDidMount() {
+    const nav = document.getElementById('mainnav');
+    if (nav) {
+      const spacer = document.createElement('div');
+      nav.parentNode.insertBefore(spacer, nav.nextSibling);
+      const topbarH = nav.offsetTop;
+      this._onScroll = () => {
+        const fix = window.scrollY > topbarH;
+        if (fix && nav.style.position !== 'fixed') {
+          spacer.style.height = nav.offsetHeight + 'px';
+          Object.assign(nav.style, { position: 'fixed', top: '0', left: '0', right: '0' });
+        } else if (!fix && nav.style.position === 'fixed') {
+          Object.assign(nav.style, { position: 'sticky', left: '', right: '' });
+          spacer.style.height = '0';
+        }
+      };
+      window.addEventListener('scroll', this._onScroll, { passive: true });
+      this._onScroll();
+    }
+    const anim = this.props.animationer ?? true;
+    const els = document.querySelectorAll('[data-reveal]');
+    const counters = document.querySelectorAll('[data-count]');
+    const fmt = (n, sep) => sep ? Math.round(n).toString().replace(/\B(?=(\d{3})+(?!\d))/g, '\u00a0') : Math.round(n).toString();
+    counters.forEach(c => { c.textContent = fmt(+c.dataset.count, c.dataset.sep); });
+    if (!anim) return;
+    els.forEach(el => {
+      el.style.opacity = '0';
+      const base = el.style.transform || '';
+      el.dataset.baseTransform = base;
+      el.style.transform = base + ' translateY(26px)';
+      el.style.transition = 'opacity .7s cubic-bezier(.2,.6,.2,1), transform .7s cubic-bezier(.2,.6,.2,1)';
+    });
+    this._io = new IntersectionObserver((entries) => {
+      entries.forEach(en => {
+        if (!en.isIntersecting) return;
+        const el = en.target;
+        const sibs = Array.from(el.parentNode.querySelectorAll(':scope > [data-reveal]'));
+        const i = Math.max(0, sibs.indexOf(el));
+        el.style.transitionDelay = (i * 0.12) + 's';
+        el.style.opacity = '1';
+        el.style.transform = el.dataset.baseTransform;
+        setTimeout(() => { el.style.transitionDelay = ''; }, i * 120 + 800);
+        this._io.unobserve(el);
+      });
+    }, { threshold: 0.15 });
+    els.forEach(el => this._io.observe(el));
+    // Scroll parallax on decorative blobs — uses the independent `translate`
+    // property so it never conflicts with their transform keyframe animations.
+    const blobs = Array.from(document.querySelectorAll('div[style*="blobFloat"], div[style*="blobDrift"]'))
+      .map((el, i) => ({ el, speed: 0.05 + (i % 4) * 0.04, dir: i % 2 ? 1 : -1 }));
+    let ticking = false;
+    this._onParallax = () => {
+      if (ticking) return;
+      ticking = true;
+      requestAnimationFrame(() => {
+        const vh = window.innerHeight;
+        blobs.forEach(b => {
+          const r = b.el.parentNode.getBoundingClientRect();
+          if (r.bottom < -200 || r.top > vh + 200) return;
+          const progress = (vh - r.top) / (vh + r.height);
+          b.el.style.translate = '0 ' + (b.dir * (progress - 0.5) * 2 * b.speed * 300).toFixed(1) + 'px';
+        });
+        ticking = false;
+      });
+    };
+    window.addEventListener('scroll', this._onParallax, { passive: true });
+    this._onParallax();
+  }
+  componentWillUnmount() { if (this._io) this._io.disconnect(); if (this._onScroll) window.removeEventListener('scroll', this._onScroll); if (this._onParallax) window.removeEventListener('scroll', this._onParallax); }
+  renderVals() {
+    return { swish100: this.swishLink(100), swish200: this.swishLink(200), swish500: this.swishLink(500) };
+  }
+}
+</script>
+</body>
+</html>
